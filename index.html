@@ -1,2 +1,51 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><title>Nishtha Pandey</title></head><body><h1>Nishtha Pandey</h1></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nishtha Pandey — AI/ML Engineer exploring RAG systems, Transformer architectures, and LLM evaluation." />
+  <meta name="theme-color" content="#f7f7f4" />
+  <title>Nishtha Pandey — AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#top">NP<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#writing">Writing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <a class="resume-link" href="assets/resume.pdf" target="_blank" rel="noreferrer">Resume <span>↗</span></a>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · AI/ML ENGINEERING</div>
+        <h1>Nishtha<br><em>Pandey.</em></h1>
+        <div class="hero-bottom"><p class="hero-role">AI/ML Engineer — RAG Pipelines, Transformer Architectures &amp; LLM Evaluation</p><p class="hero-intro">I build intelligent systems that can retrieve, reason, and evaluate — with a focus on making AI applications more reliable, transparent, and useful.</p></div>
+        <div class="hero-meta"><span>Based in India</span><span>·</span><span>Manipal University Jaipur</span><span>·</span><span>Class of 2027</span></div>
+      </section>
+      <section class="statement section-rule" id="about">
+        <div class="section-label">01 / RESEARCH DIRECTION</div><div class="statement-content"><h2>Beyond the single-shot answer.</h2><p class="statement-lead">I’m interested in building AI systems that know how to retrieve evidence, examine their own outputs, and surface uncertainty instead of simply sounding confident.</p><p class="muted">My work sits across retrieval-augmented generation, multi-agent reasoning, Transformer architectures, and evaluation methods for LLM reliability. I enjoy understanding the mechanisms beneath an application as much as building the application itself.</p><div class="topic-list"><span>RAG SYSTEMS</span><span>TRANSFORMERS</span><span>LLM EVALUATION</span><span>APPLIED AI</span></div></div>
+      </section>
+      <section class="work section-rule" id="work"><div class="section-heading"><div class="section-label">02 / SELECTED WORK</div><p class="muted">Experiments, systems, and engineering projects.</p></div>
+        <article class="project featured"><div class="project-number">01</div><div class="project-main"><div class="project-topline"><span>PYTORCH · TRANSFORMERS · PERFORMANCE</span><span>RESEARCH / IN PROGRESS</span></div><h3>Adaptive Attention Benchmark<br>&amp; Routing Framework</h3><p>Exploring the performance trade-offs between exact softmax attention and kernelized linear attention, with an adaptive routing mechanism that selects strategies based on sequence characteristics.</p><ul class="project-facts"><li>Implemented causal and non-causal SDPA and linear attention variants.</li><li>Benchmarked 9 sequence lengths from 128 to 4,096 tokens; preliminary crossover around 768–832 tokens.</li><li>Built a decoder-only Transformer and TinyStories training/evaluation pipeline.</li></ul><div class="tags"><span>Python</span><span>PyTorch</span><span>Linear Attention</span><span>SDPA</span></div></div></article>
+        <article class="project"><div class="project-number">02</div><div class="project-main"><div class="project-topline"><span>FASTAPI · OLLAMA · NEXT.JS</span><span>AI SYSTEMS</span></div><h3>openAudit-Reasoner-V2</h3><p>A multi-agent LLM orchestration platform that generates parallel perspectives, evaluates disagreement, and makes decision traces inspectable.</p><ul class="project-facts"><li>Four specialized agents: Fast, Careful, Creative, and Critical.</li><li>Evaluation layer scores outputs and flags disagreement as an uncertainty signal.</li><li>NLI-based evaluation showed roughly 60% reduction in hallucinated responses versus a single-agent baseline.</li></ul><div class="tags"><span>FastAPI</span><span>LLM Orchestration</span><span>NLI</span><span>Python</span></div><a class="text-link" href="https://github.com/np-helios/openAudit-reasoner-V2" target="_blank" rel="noreferrer">Explore repository ↗</a></div></article>
+        <article class="project"><div class="project-number">03</div><div class="project-main"><div class="project-topline"><span>RAG · VOICE AGENTS · TOOL CALLING</span><span>APPLIED AI</span></div><h3>AI Persona</h3><p>A RAG-grounded personal AI persona that answers questions using resume and GitHub context, with a voice interface and interview-scheduling workflow.</p><ul class="project-facts"><li>Qdrant and SentenceTransformers for retrieval-grounded responses.</li><li>Vapi, Deepgram, and ElevenLabs for voice interaction.</li><li>Reported evaluation: 0% hallucination, 100% recall@5, 840 ms voice latency, and 80% booking success across test calls.</li></ul><div class="tags"><span>RAG</span><span>Qdrant</span><span>Vapi</span><span>Deepgram</span><span>OAuth</span></div><a class="text-link" href="https://github.com/np-helios/ai-persona" target="_blank" rel="noreferrer">Explore repository ↗</a></div></article>
+      </section>
+      <section class="experience section-rule"><div class="section-heading"><div class="section-label">03 / EXPERIENCE</div><p class="muted">Research, evaluation, and structured technical learning.</p></div>
+        <div class="timeline-item"><div class="timeline-date">JUL 2026 — SEP 2026</div><div><h3>AI Model Evaluator <span>· Alignerr</span></h3><p>Evaluated LLM outputs side by side, assessing response quality, reasoning, and appropriateness of actions; delivered structured comparative judgments for model evaluation and alignment.</p></div></div>
+        <div class="timeline-item"><div class="timeline-date">FEB 2026 — AUG 2026</div><div><h3>Data Analytics Trainee <span>· PwC CEDA Launchpad</span></h3><p>Completed professional learning tracks across GenAI and prompt engineering, modern data systems, Python programming, data engineering, and responsive web design; cleared the integrated assessment and micro-certification exam for each completed course.</p></div></div>
+        <div class="timeline-item"><div class="timeline-date">SEP 2025 — NOV 2025</div><div><h3>ML Research Intern <span>· Suvidha Foundation</span></h3><p>Built a hierarchical RAG medical summarization pipeline with document clustering, multi-stage retrieval, citation grounding, and an NLI-based hallucination detection layer.</p></div></div>
+      </section>
+      <section class="capabilities section-rule"><div class="section-label">04 / TOOLKIT</div><div class="skill-grid"><div><h4>LANGUAGES</h4><p>Python · C++ · SQL</p></div><div><h4>AI / LLM</h4><p>LangChain · LangGraph · Hugging Face · Ollama · RAG · Multi-agent systems · LLM evaluation</p></div><div><h4>MACHINE LEARNING</h4><p>PyTorch · Scikit-learn · NLP · NumPy · Pandas · Matplotlib</p></div><div><h4>DATA &amp; INFRASTRUCTURE</h4><p>Qdrant · ChromaDB · PostgreSQL · MongoDB · Docker · Linux · Git</p></div><div><h4>COMPUTER SCIENCE</h4><p>DSA · OOP · DBMS · Operating Systems · Computer Networks</p></div></div></section>
+      <section class="writing section-rule" id="writing"><div class="section-heading"><div class="section-label">05 / NOTES &amp; WRITING</div><p class="muted">Ideas I’m exploring and explaining.</p></div>
+        <a class="writing-item" href="https://medium.com/@pandeynishtha2024ssi/why-single-llms-lie-about-their-confidence-and-what-multi-agent-systems-do-instead-e738b3261c2e" target="_blank" rel="noreferrer"><span class="writing-type">MEDIUM · AI SYSTEMS</span><span class="writing-title">Why Single LLMs Lie About Their Confidence (And What Multi-Agent Systems Do Instead)</span><span class="arrow">↗</span></a>
+        <div class="writing-item"><span class="writing-type">MEDIUM · RAG / VOICE</span><span class="writing-title">Building an AI Persona — RAG-grounded chat &amp; voice agent, a how-to guide</span><span class="arrow">—</span></div><p class="writing-note">One published article; another technical write-up in the works.</p>
+      </section>
+      <section class="credentials section-rule"><div class="section-label">06 / MILESTONES</div><div class="credential-list"><p><span>2026</span> PwC CEDA Launchpad — Data Analytics Track</p><p><span>2026</span> Code for Bharat Season 2 — Finalist among 14,000+ teams</p><p><span>—</span> DeepLearning.AI — RAG &amp; Deep Learning Specialization</p><p><span>—</span> Red Hat — System Administration I &amp; II</p><p><span>150+</span> LeetCode problems solved</p></div></section>
+      <section class="contact section-rule" id="contact"><div class="section-label">07 / GET IN TOUCH</div><h2>Let’s build something<br><em>thoughtful.</em></h2><p class="muted">Open to conversations about AI/ML engineering, research, and software opportunities.</p><div class="contact-links"><a href="mailto:pandeynishtha2024ssi@gmail.com">Email ↗</a><a href="https://linkedin.com/in/nishtha-pandey-428070328" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/np-helios" target="_blank" rel="noreferrer">GitHub · @np-helios ↗</a><a href="assets/resume.pdf" target="_blank" rel="noreferrer">Download resume ↗</a></div></section>
+    </main>
+    <footer><span>© <span id="year"></span> Nishtha Pandey</span><span>Designed for the curious.</span><a href="#top">Back to top ↑</a></footer>
+  </div><script src="script.js"></script>
+</body></html>
