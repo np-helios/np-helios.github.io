@@ -102,3 +102,36 @@ footer a { color: var(--accent); }
   .wordmark { font-size: 21px; }
   .resume-link { font-size: 9px; }
 }
+
+/* NISH.LAB-inspired live visual layer */
+.hero{position:relative;isolation:isolate}
+.hero-orbit{position:absolute;width:clamp(150px,20vw,245px);height:clamp(150px,20vw,245px);right:2%;top:92px;display:grid;place-items:center;pointer-events:none;z-index:0;transform:rotate(-18deg)}
+.hero-orbit-ring{position:absolute;width:100%;height:62%;border:1px solid #9b806e;border-radius:50%;transform:rotate(45deg)}
+.hero-orbit:before{content:"";position:absolute;width:70%;height:100%;border:1px solid #b7a8a0;border-radius:50%;transform:rotate(-30deg)}
+.hero-orbit-core{width:65px;height:65px;border-radius:50%;display:grid;place-content:center;text-align:center;background:#8f4939;color:#fff;font:700 13px var(--mono);box-shadow:0 0 45px #8f493944;z-index:1}
+.hero-orbit>span{position:absolute;bottom:0;right:-25px;font:8px var(--mono);letter-spacing:.08em;color:var(--accent);transform:rotate(18deg)}
+.hero h1{position:relative;z-index:1}
+.project{grid-template-columns:55px minmax(180px,.7fr) minmax(0,1.3fr);align-items:start}
+.project-art{height:250px;position:relative;overflow:hidden;border-radius:2px;isolation:isolate}
+.visual-label{position:absolute;top:13px;left:13px;z-index:3;font:8px var(--mono);letter-spacing:.08em;color:#f1f0e9}
+.attention-art{background:radial-gradient(ellipse at center,#596b38,#25291f 70%)}
+.matrix{position:absolute;inset:48px 25px 42px;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(7,1fr);gap:4px;transform:rotate(-12deg) scale(1.1)}
+.matrix span{background:#c6ff4d;opacity:.12;border:1px solid #c6ff4d66;animation:matrixPulse 2.8s infinite alternate}
+.matrix span:nth-child(3n){opacity:.75}.matrix span:nth-child(5n){opacity:.38}.matrix span:nth-child(7n){opacity:.95}
+@keyframes matrixPulse{to{opacity:.08;transform:scale(.82)}}
+.visual-foot{position:absolute;bottom:13px;left:13px;right:13px;display:flex;justify-content:space-between;font:8px var(--mono);color:#d8e6b6;letter-spacing:.05em}
+.agent-art{background:radial-gradient(circle,#40314f,#1d1a21 72%)}
+.agent-lines{position:absolute;inset:0;background:linear-gradient(30deg,transparent 49.7%,#b9a2f755 50%,transparent 50.3%),linear-gradient(150deg,transparent 49.7%,#b9a2f755 50%,transparent 50.3%)}
+.agent-node,.agent-hub{position:absolute;border:1px solid #b5a0e8;background:#292235;padding:9px;font:8px var(--mono);color:#eee7ff}
+.node-a{top:58px;left:13px}.node-b{top:58px;right:13px}.node-c{bottom:40px;left:13px}.node-d{bottom:40px;right:13px}
+.agent-hub{top:42%;left:calc(50% - 34px);width:68px;height:55px;display:grid;place-content:center;text-align:center;background:#a48aff;color:#17121f;font-weight:bold}
+.persona-art{background:radial-gradient(circle at 50% 42%,#65402f,#211d19 72%)}
+.persona-orb{position:absolute;top:62px;left:calc(50% - 53px);width:106px;height:106px;border-radius:50%;display:grid;place-content:center;text-align:center;background:linear-gradient(140deg,#ffad7b,#8f4939);font-size:31px;font-weight:700;color:#fff;box-shadow:0 0 55px #ff704f44}
+.persona-orb span{color:#d5ff70}
+.voice-wave{position:absolute;bottom:45px;left:10%;right:10%;height:34px;display:flex;align-items:center;justify-content:center;gap:5px}
+.voice-wave i{width:4px;height:14px;background:#ff9b78;border-radius:4px;animation:voiceWave .8s ease-in-out infinite alternate}
+.voice-wave i:nth-child(2n){height:29px;animation-delay:.2s}.voice-wave i:nth-child(3n){height:21px;animation-delay:.4s}
+@keyframes voiceWave{to{transform:scaleY(.35)}}
+@media(max-width:900px){.project{grid-template-columns:38px minmax(140px,.7fr) minmax(0,1.3fr);gap:15px}.project-art{height:220px}.hero-orbit{right:0;opacity:.85}}
+@media(max-width:700px){.project{grid-template-columns:28px 1fr;gap:10px}.project-art{grid-column:2;height:190px}.project-main{grid-column:2}.project-number{grid-row:1 / span 2}.hero-orbit{width:120px;height:120px;right:0;top:48px;opacity:.7}.hero-orbit-core{width:43px;height:43px;font-size:9px}.hero-orbit>span{font-size:6px;right:-12px}}
+@media(prefers-reduced-motion:reduce){.matrix span,.voice-wave i{animation:none!important}}
